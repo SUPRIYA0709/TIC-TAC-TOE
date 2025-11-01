@@ -1,0 +1,149 @@
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background-color: #000;
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#title {
+  font-size: 3.5em;
+  color: #ff69b4; /* hot pink */
+  text-shadow:
+    0 0 4px #ff69b4,
+    0 0 8px #ff69b4,
+    
+  font-family: 'Orbitron', sans-serif;
+  margin-bottom: 20px;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+
+h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+  color: #0ff;
+  text-shadow: 0 0 10px rgb(33, 144, 144);
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 15px;
+  padding: 20px;
+  background-color: #111;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #0ff;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background-color: #222;
+  border: 2px solid transparent; /* no default glow */
+  border-radius: 10px;
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.cell:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #0ff;
+}
+
+.x-cell {
+  background-color: #ff69b4; /* hot pink */
+  color: #fff;
+  box-shadow: 0 0 15px #ff69b4;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: bold;
+  border: 2px solid #ff69b4;
+}
+
+.o-cell {
+  background-color: #1e90ff; /* dodger blue */
+  color: #fff;
+  box-shadow: 0 0 15px #1e90ff;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: bold;
+  border: 2px solid #1e90ff;
+}
+.x-glow {
+  color: #ff69b4 !important; /* hot pink */
+  text-shadow:
+    0 0 4px #ff69b4,
+    0 0 8px #ff69b4;
+}
+
+.o-glow {
+  color: #1e90ff !important; /* dodger blue */
+  text-shadow:
+    0 0 4px #1e90ff,
+    0 0 8px #1e90ff;
+}
+
+
+
+#status {
+  font-size: 1.5em;
+  margin: 20px 0;
+  color: #fff;
+  text-shadow: 0 0 5px #0ff;
+}
+
+#reset {
+  padding: 10px 20px;
+  font-size: 1em;
+  background-color: #484646;         /* white background */
+  color: #000;                    /* black text */
+  border: 2px solid #0ff;         /* black outline */
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#reset:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+#reset:hover {
+  background-color: #00ffff;
+}
+#mode-selector {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+#mode-selector button {
+  padding: 10px 20px;
+  font-size: 1em;
+  background-color: #484646;
+  color: #0e0b0b;
+  border: 2px solid #0ff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#mode-selector button:hover {
+  background-color: #0ff;
+  color: #000;
+  box-shadow: 0 0 10px #0ff;
+}
+.x-win {
+  color: #ff69b4 !important; /* hot pink */
+}
+
+.o-win {
+  color: #1e90ff !important; /* blue */
+}
